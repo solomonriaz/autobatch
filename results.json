@@ -1,0 +1,59 @@
+[
+  {
+    "posts": 10,
+    "one by one": {
+      "queries": 132,
+      "ms_with_waiting": 200.54,
+      "ms_without_waiting": 0.53
+    },
+    "autobatch": {
+      "queries": 6,
+      "ms_with_waiting": 10.62,
+      "ms_without_waiting": 0.57
+    },
+    "by hand": {
+      "queries": 4,
+      "ms_with_waiting": 6.32,
+      "ms_without_waiting": 0.15
+    },
+    "rounds": 4
+  },
+  {
+    "posts": 50,
+    "one by one": {
+      "queries": 618,
+      "ms_with_waiting": 938.21,
+      "ms_without_waiting": 1.21
+    },
+    "autobatch": {
+      "queries": 6,
+      "ms_with_waiting": 13.14,
+      "ms_without_waiting": 0.97
+    },
+    "by hand": {
+      "queries": 4,
+      "ms_with_waiting": 6.85,
+      "ms_without_waiting": 0.22
+    },
+    "rounds": 4
+  },
+  {
+    "posts": 200,
+    "one by one": {
+      "queries": 2422,
+      "ms_with_waiting": 3678.69,
+      "ms_without_waiting": 3.95
+    },
+    "autobatch": {
+      "queries": 6,
+      "ms_with_waiting": 19.02,
+      "ms_without_waiting": 2.95
+    },
+    "by hand": {
+      "queries": 4,
+      "ms_with_waiting": 8.5,
+      "ms_without_waiting": 0.6
+    },
+    "rounds": 4
+  }
+]
